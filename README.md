@@ -60,6 +60,3 @@ Quantitative reasoning and closed-form calculation (option payoff diagrams, valu
 
 The risk-neutral density from option prices is not a real-world probability forecast, and the loss-aversion/weighting parameters used here (λ=2.25, γ implicit in the quoted weights) are standard literature estimates rather than parameters fitted to a specific individual, real elicited preferences vary substantially around these averages. A natural extension would be fitting these parameters to actual choice data rather than applying published estimates.
 
-## Author
-
-**Amba Sharma** — BSc Mathematics (Applied Mathematics emphasis), University of Leicester. Individual coursework; also drew on my placement in Behavioural Science at Swiss Re.
